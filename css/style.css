@@ -1,0 +1,25 @@
+body {
+    background-color: black;
+}
+
+h1{
+    color: red;
+}
+
+.card{
+    background-color: white;
+    width: 40%;
+    margin: auto;
+}
+
+.header-card{
+    padding: 20px;
+}
+
+.image img{
+    width: 100%
+}
+
+.content-card{
+    padding: 20px;
+}
